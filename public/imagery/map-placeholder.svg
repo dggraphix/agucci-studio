@@ -1,0 +1,22 @@
+<svg width="1080" height="720" viewBox="0 0 1080 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1080" height="720" rx="34" fill="#0F0B0C"/>
+  <g opacity="0.24" stroke="#F4E7DC" stroke-width="1.5">
+    <path d="M96 96H984"/>
+    <path d="M96 196H984"/>
+    <path d="M96 296H984"/>
+    <path d="M96 396H984"/>
+    <path d="M96 496H984"/>
+    <path d="M96 596H984"/>
+    <path d="M156 56V664"/>
+    <path d="M316 56V664"/>
+    <path d="M476 56V664"/>
+    <path d="M636 56V664"/>
+    <path d="M796 56V664"/>
+    <path d="M956 56V664"/>
+  </g>
+  <path d="M0 464C178 420 260 250 400 250C548 250 612 470 760 470C886 470 980 318 1080 270" stroke="#D5AF93" stroke-opacity="0.28" stroke-width="6"/>
+  <circle cx="620" cy="364" r="64" fill="#D5AF93" fill-opacity="0.16"/>
+  <path d="M620 292C576.667 292 542 327.111 542 370.444C542 429.333 620 508 620 508C620 508 698 429.333 698 370.444C698 327.111 663.333 292 620 292ZM620 399.889C603.556 399.889 590.111 386.444 590.111 370C590.111 353.556 603.556 340.111 620 340.111C636.444 340.111 649.889 353.556 649.889 370C649.889 386.444 636.444 399.889 620 399.889Z" fill="#F4E7DC"/>
+  <text x="114" y="116" fill="#D5AF93" fill-opacity="0.72" font-family="Arial, sans-serif" font-size="18" letter-spacing="7">LOCATION</text>
+  <text x="114" y="174" fill="#F4E7DC" font-family="Georgia, serif" font-size="52">Mississauga studio</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg width="800" height="1080" viewBox="0 0 800 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="60" x2="760" y2="1010" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#241816"/>
+      <stop offset="0.5" stop-color="#120D0D"/>
+      <stop offset="1" stop-color="#0A0708"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(586 248) rotate(90) scale(326 268)">
+      <stop stop-color="#D5AF93" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#D5AF93" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(250 848) rotate(90) scale(280 220)">
+      <stop stop-color="#B88478" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#B88478" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="175" y1="144" x2="675" y2="796" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4E7DC" stop-opacity="0.78"/>
+      <stop offset="1" stop-color="#B88478" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1080" rx="44" fill="url(#bg)"/>
+  <circle cx="586" cy="248" r="326" fill="url(#glowA)"/>
+  <circle cx="250" cy="848" r="280" fill="url(#glowB)"/>
+  <path d="M608 140C563 194 547 265 562 352C580 455 636 540 641 643C646 737 593 824 492 914" stroke="url(#line)" stroke-width="4"/>
+  <path d="M501 92C440 166 400 269 416 390C429 484 501 582 513 682C528 793 481 892 371 980" stroke="#F4E7DC" stroke-opacity="0.28" stroke-width="2"/>
+  <path d="M292 146C218 237 172 352 187 474C201 590 289 678 310 786C325 863 298 930 238 992" stroke="#F4E7DC" stroke-opacity="0.16" stroke-width="2"/>
+  <rect x="88" y="132" width="188" height="248" rx="30" fill="white" fill-opacity="0.035" stroke="white" stroke-opacity="0.08"/>
+  <rect x="538" y="720" width="148" height="194" rx="26" fill="white" fill-opacity="0.035" stroke="white" stroke-opacity="0.08"/>
+  <text x="88" y="930" fill="#F4E7DC" fill-opacity="0.74" font-family="Georgia, serif" font-size="26" letter-spacing="6">AGUCCI STUDIO</text>
+  <text x="88" y="972" fill="#D5AF93" fill-opacity="0.72" font-family="Arial, sans-serif" font-size="18" letter-spacing="7">LUXURY HAIR &amp; BEAUTY</text>
+</svg>

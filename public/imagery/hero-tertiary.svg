@@ -1,0 +1,20 @@
+<svg width="520" height="720" viewBox="0 0 520 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="40" y1="40" x2="478" y2="692" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1D1413"/>
+      <stop offset="0.5" stop-color="#100C0D"/>
+      <stop offset="1" stop-color="#050405"/>
+    </linearGradient>
+    <radialGradient id="rose" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(310 216) rotate(90) scale(214 170)">
+      <stop stop-color="#B88478" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#B88478" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="520" height="720" rx="34" fill="url(#bg)"/>
+  <circle cx="310" cy="216" r="214" fill="url(#rose)"/>
+  <path d="M359 88C302 151 274 244 287 348C301 458 359 549 363 627" stroke="#F4E7DC" stroke-opacity="0.7" stroke-width="3"/>
+  <path d="M274 72C204 148 166 258 177 383C188 500 252 585 266 664" stroke="#F4E7DC" stroke-opacity="0.24" stroke-width="2"/>
+  <rect x="84" y="468" width="146" height="152" rx="24" fill="white" fill-opacity="0.04" stroke="white" stroke-opacity="0.08"/>
+  <text x="84" y="124" fill="#D5AF93" fill-opacity="0.7" font-family="Arial, sans-serif" font-size="16" letter-spacing="6">ELEVATED FINISH</text>
+  <text x="84" y="170" fill="#F4E7DC" font-family="Georgia, serif" font-size="42">soft glam</text>
+</svg>

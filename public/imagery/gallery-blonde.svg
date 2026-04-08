@@ -1,0 +1,20 @@
+<svg width="860" height="980" viewBox="0 0 860 980" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="58" y1="44" x2="790" y2="936" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F1E0D0"/>
+      <stop offset="0.46" stop-color="#DDB998"/>
+      <stop offset="1" stop-color="#8B6759"/>
+    </linearGradient>
+    <radialGradient id="warm" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(596 216) rotate(90) scale(282 236)">
+      <stop stop-color="white" stop-opacity="0.62"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="860" height="980" rx="38" fill="url(#bg)"/>
+  <circle cx="596" cy="216" r="282" fill="url(#warm)"/>
+  <path d="M305 88C392 184 438 293 437 424C437 560 390 690 275 852" stroke="#FFF9F4" stroke-opacity="0.9" stroke-width="4"/>
+  <path d="M417 62C499 156 551 270 547 410C543 542 486 676 356 862" stroke="#FFF9F4" stroke-opacity="0.38" stroke-width="2"/>
+  <rect x="98" y="626" width="158" height="174" rx="28" fill="#F7E9DE" fill-opacity="0.45"/>
+  <text x="100" y="164" fill="#3D2A26" fill-opacity="0.72" font-family="Arial, sans-serif" font-size="18" letter-spacing="7">LUMINOUS COLOUR</text>
+  <text x="100" y="216" fill="#2A1A17" font-family="Georgia, serif" font-size="52">blonde dimension</text>
+</svg>

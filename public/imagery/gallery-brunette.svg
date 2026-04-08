@@ -1,0 +1,20 @@
+<svg width="860" height="980" viewBox="0 0 860 980" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="66" y1="42" x2="798" y2="944" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#281A18"/>
+      <stop offset="0.45" stop-color="#140F10"/>
+      <stop offset="1" stop-color="#070607"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(530 262) rotate(90) scale(280 230)">
+      <stop stop-color="#9E7768" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#9E7768" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="860" height="980" rx="38" fill="url(#bg)"/>
+  <circle cx="530" cy="262" r="280" fill="url(#glow)"/>
+  <path d="M462 102C518 173 547 255 548 348C551 500 470 617 436 748C422 804 423 851 454 910" stroke="#F4E7DC" stroke-opacity="0.78" stroke-width="4"/>
+  <path d="M344 136C396 210 419 285 415 382C411 483 366 573 314 664C279 727 264 799 281 884" stroke="#F4E7DC" stroke-opacity="0.24" stroke-width="2"/>
+  <rect x="102" y="718" width="164" height="146" rx="24" fill="white" fill-opacity="0.04" stroke="white" stroke-opacity="0.08"/>
+  <text x="102" y="154" fill="#D5AF93" fill-opacity="0.76" font-family="Arial, sans-serif" font-size="18" letter-spacing="7">RICH GLOSS</text>
+  <text x="102" y="206" fill="#F4E7DC" font-family="Georgia, serif" font-size="50">brunette shine</text>
+</svg>

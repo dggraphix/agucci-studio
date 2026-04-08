@@ -1,0 +1,20 @@
+<svg width="1080" height="980" viewBox="0 0 1080 980" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="86" y1="42" x2="1020" y2="932" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#241817"/>
+      <stop offset="0.44" stop-color="#100C0D"/>
+      <stop offset="1" stop-color="#050405"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(744 230) rotate(90) scale(304 248)">
+      <stop stop-color="#D1A18C" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#D1A18C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1080" height="980" rx="42" fill="url(#bg)"/>
+  <circle cx="744" cy="230" r="304" fill="url(#glow)"/>
+  <path d="M432 96C524 176 592 270 624 372C674 530 656 678 592 872" stroke="#F4E7DC" stroke-opacity="0.82" stroke-width="5"/>
+  <path d="M322 130C430 226 500 342 524 474C543 579 526 694 466 868" stroke="#F4E7DC" stroke-opacity="0.2" stroke-width="2"/>
+  <rect x="126" y="686" width="212" height="170" rx="26" fill="white" fill-opacity="0.04" stroke="white" stroke-opacity="0.08"/>
+  <text x="126" y="170" fill="#D5AF93" fill-opacity="0.72" font-family="Arial, sans-serif" font-size="18" letter-spacing="7">CELEBRATIONS / BRIDAL / FORMAL</text>
+  <text x="126" y="228" fill="#F4E7DC" font-family="Georgia, serif" font-size="62">occasion styling</text>
+</svg>

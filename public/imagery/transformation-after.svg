@@ -1,0 +1,20 @@
+<svg width="760" height="940" viewBox="0 0 760 940" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="50" y1="40" x2="706" y2="902" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#211615"/>
+      <stop offset="0.42" stop-color="#0E0B0C"/>
+      <stop offset="1" stop-color="#050405"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(500 222) rotate(90) scale(240 200)">
+      <stop stop-color="#D5AF93" stop-opacity="0.66"/>
+      <stop offset="1" stop-color="#D5AF93" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="760" height="940" rx="36" fill="url(#bg)"/>
+  <circle cx="500" cy="222" r="240" fill="url(#halo)"/>
+  <path d="M382 86C447 164 482 248 490 346C503 490 448 618 374 820" stroke="#F4E7DC" stroke-opacity="0.84" stroke-width="4"/>
+  <path d="M286 118C358 198 389 296 388 412C388 518 355 640 298 826" stroke="#F4E7DC" stroke-opacity="0.24" stroke-width="2"/>
+  <text x="92" y="136" fill="#D5AF93" fill-opacity="0.74" font-family="Arial, sans-serif" font-size="18" letter-spacing="7">AFTER</text>
+  <text x="92" y="192" fill="#F4E7DC" font-family="Georgia, serif" font-size="48">the agucci finish</text>
+  <rect x="92" y="688" width="176" height="152" rx="24" fill="white" fill-opacity="0.04" stroke="white" stroke-opacity="0.08"/>
+</svg>

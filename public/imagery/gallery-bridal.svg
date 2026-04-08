@@ -1,0 +1,20 @@
+<svg width="860" height="980" viewBox="0 0 860 980" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="62" y1="40" x2="800" y2="940" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E1515"/>
+      <stop offset="0.44" stop-color="#0F0B0C"/>
+      <stop offset="1" stop-color="#070506"/>
+    </linearGradient>
+    <radialGradient id="rose" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(530 256) rotate(90) scale(286 242)">
+      <stop stop-color="#C48C84" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#C48C84" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="860" height="980" rx="38" fill="url(#bg)"/>
+  <circle cx="530" cy="256" r="286" fill="url(#rose)"/>
+  <path d="M335 116C417 182 478 260 507 344C554 478 546 617 498 790" stroke="#F4E7DC" stroke-opacity="0.84" stroke-width="4"/>
+  <path d="M260 146C350 231 408 335 420 458C430 557 411 670 364 838" stroke="#F4E7DC" stroke-opacity="0.24" stroke-width="2"/>
+  <rect x="118" y="698" width="178" height="160" rx="24" fill="white" fill-opacity="0.04" stroke="white" stroke-opacity="0.08"/>
+  <text x="118" y="166" fill="#D5AF93" fill-opacity="0.76" font-family="Arial, sans-serif" font-size="18" letter-spacing="7">OCCASION BEAUTY</text>
+  <text x="118" y="220" fill="#F4E7DC" font-family="Georgia, serif" font-size="52">soft glamour</text>
+</svg>

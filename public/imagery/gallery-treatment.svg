@@ -1,0 +1,24 @@
+<svg width="860" height="980" viewBox="0 0 860 980" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="58" y1="38" x2="802" y2="940" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#141010"/>
+      <stop offset="0.52" stop-color="#0B090A"/>
+      <stop offset="1" stop-color="#050405"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(648 214) rotate(90) scale(268 238)">
+      <stop stop-color="#D5AF93" stop-opacity="0.66"/>
+      <stop offset="1" stop-color="#D5AF93" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ribbon" x1="220" y1="132" x2="568" y2="858" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4E7DC" stop-opacity="0.82"/>
+      <stop offset="1" stop-color="#B88478" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+  <rect width="860" height="980" rx="38" fill="url(#bg)"/>
+  <circle cx="648" cy="214" r="268" fill="url(#halo)"/>
+  <path d="M265 124C401 198 528 332 553 470C573 583 497 682 389 828" stroke="url(#ribbon)" stroke-width="6"/>
+  <path d="M194 190C320 256 434 386 455 496C474 599 415 694 318 822" stroke="#F4E7DC" stroke-opacity="0.25" stroke-width="2"/>
+  <rect x="110" y="714" width="178" height="154" rx="24" fill="white" fill-opacity="0.04" stroke="white" stroke-opacity="0.08"/>
+  <text x="110" y="162" fill="#D5AF93" fill-opacity="0.76" font-family="Arial, sans-serif" font-size="18" letter-spacing="7">SMOOTHING &amp; REPAIR</text>
+  <text x="110" y="214" fill="#F4E7DC" font-family="Georgia, serif" font-size="52">silk finish</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg width="560" height="760" viewBox="0 0 560 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="46" y1="28" x2="528" y2="728" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E6D0BF"/>
+      <stop offset="0.45" stop-color="#CDAA90"/>
+      <stop offset="1" stop-color="#8D6B60"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(390 156) rotate(90) scale(218 170)">
+      <stop stop-color="white" stop-opacity="0.62"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="560" height="760" rx="36" fill="url(#bg)"/>
+  <circle cx="390" cy="156" r="218" fill="url(#halo)"/>
+  <path d="M171 130C250 199 285 280 290 373C295 460 270 532 196 614" stroke="#FFF8F3" stroke-opacity="0.8" stroke-width="3"/>
+  <path d="M254 94C339 166 381 272 376 400C370 494 320 588 232 682" stroke="#FFF8F3" stroke-opacity="0.38" stroke-width="2"/>
+  <rect x="72" y="118" width="116" height="132" rx="22" fill="white" fill-opacity="0.16"/>
+  <rect x="312" y="520" width="136" height="154" rx="22" fill="#433330" fill-opacity="0.14"/>
+  <text x="74" y="674" fill="#2B1C1A" fill-opacity="0.78" font-family="Arial, sans-serif" font-size="18" letter-spacing="6">CONSULTATION</text>
+  <text x="74" y="714" fill="#3D2A27" font-family="Georgia, serif" font-size="34">tone, texture, finish</text>
+</svg>
